@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — SILH.</title>
+  <meta name="description" content="Contact SILH. for press, wholesale, collaboration and general inquiries. Tokyo-based unisex fashion label.">
+  <meta property="og:title" content="Contact — SILH.">
+  <meta property="og:description" content="Contact SILH. for press, wholesale, collaboration and general inquiries. Tokyo-based unisex fashion label.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/80.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500&family=Inter:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">SILH.</a>
+    <nav class="desktop-nav" aria-label="メインナビゲーション">
+      <a href="collection.html">Collection</a>
+      <a href="lookbook.html">Lookbook</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="is-active" aria-current="page">Contact</a>
+      <a class="nav-store" href="store.html">Online Store</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-overlay" aria-label="メニュー">
+      <span class="menu-bars" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay-top">
+      <span class="logo">SILH.</span>
+    </div>
+    <nav class="nav-overlay-list" aria-label="モバイルナビゲーション">
+      <a href="collection.html">Collection</a>
+      <a href="lookbook.html">Lookbook</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="store.html">Online Store</a>
+    </nav>
+    <div class="nav-overlay-foot">
+      <span>Tokyo, Japan</span>
+      <span>Est. 2026</span>
+    </div>
+  </div>
+
+  <main id="main" class="contact-page">
+    <header class="page-hero">
+      <p class="kicker">お問い合わせ</p>
+      <h1 class="display">Contact</h1>
+    </header>
+
+    <div class="contact-wrap">
+      <div>
+        <p class="contact-lead">For press, wholesale, collaboration<br>and general inquiries.</p>
+        <p class="contact-lead-en">取材、卸、コラボレーション、<br>その他のお問い合わせはこちらから。</p>
+
+        <form class="contact-form" action="#" method="post" novalidate>
+          <div class="field">
+            <label for="name">Name <span>お名前</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email <span>メールアドレス</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="category">Category <span>種別</span></label>
+            <select id="category" name="category" required>
+              <option value="general">General（その他）</option>
+              <option value="press">Press（取材）</option>
+              <option value="wholesale">Wholesale（卸）</option>
+              <option value="collaboration">Collaboration（コラボレーション）</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message <span>メッセージ</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button class="send-btn" type="submit">Send</button>
+        </form>
+
+        <p class="form-done" hidden tabindex="-1">Thank you for your message.<br><span>お問い合わせありがとうございます。</span></p>
+
+        <aside class="contact-aside">
+          <div class="contact-sns">
+            <p>Instagram</p>
+            <a class="text-link" href="https://www.instagram.com/silh_official/" rel="noopener noreferrer">@silh_official ↗</a>
+          </div>
+          <div class="contact-sns">
+            <p>オンラインストア</p>
+            <a class="text-link" href="store.html">Online Store</a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="media contact-visual reveal">
+        <img src="assets/images/80.webp" alt="SILH.のブランドカード、石、生地の静物" width="819" height="1024">
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <p class="footer-mark">SILH.</p>
+      <p class="footer-line">2026 Autumn / Winter — Undefined</p>
+    </div>
+    <div class="footer-grid">
+      <nav class="footer-col" aria-label="フッターナビゲーション">
+        <p class="footer-label">Home</p>
+        <a href="collection.html">Collection</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-label">Connect</p>
+        <a href="store.html">Online Store</a>
+        <a href="https://www.instagram.com/silh_official/" rel="noopener noreferrer">Instagram ↗</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label">Studio</p>
+        <p>Tokyo, Japan</p>
+        <p>Est. 2026</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Ordinary, with a different outline.</span>
+      <span>© 2026 SILH.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
